@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"goggle-map-maker","appId":"1:20635530449:android:8727ca005b972cf4fc41f0","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"goggle-map-maker","configurations":{"android":"1:20635530449:android:8727ca005b972cf4fc41f0"}}}}}}

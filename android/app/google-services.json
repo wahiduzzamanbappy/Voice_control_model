@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "20635530449",
+    "project_id": "goggle-map-maker",
+    "storage_bucket": "goggle-map-maker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:20635530449:android:8727ca005b972cf4fc41f0",
+        "android_client_info": {
+          "package_name": "com.example.voicetotext_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiryw6hjRCpiu2kcniR6PJd6inEg7NNl0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
